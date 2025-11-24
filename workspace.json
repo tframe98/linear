@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "teams": [
+    { "name": "Engineering", "key": "ENG" },
+    { "name": "Design", "key": "DES" },
+    { "name": "AI/ML", "key": "AIML" },
+    { "name": "Content", "key": "CNT" },
+    { "name": "Operations", "key": "OPS" },
+    { "name": "QA", "key": "QA" }
+  ],
+  "states": [
+    { "name": "Backlog", "type": "backlog" },
+    { "name": "Needs Spec", "type": "backlog" },
+    { "name": "Todo", "type": "unstarted" },
+    { "name": "In Progress", "type": "started" },
+    { "name": "In Review", "type": "started" },
+    { "name": "QA", "type": "started" },
+    { "name": "Ready for Release", "type": "completed" },
+    { "name": "Done", "type": "completed" },
+    { "name": "Blocked", "type": "canceled" }
+  ],
+  "labels": [
+    { "name": "frontend" },
+    { "name": "backend" },
+    { "name": "api" },
+    { "name": "ai" },
+    { "name": "nlp" },
+    { "name": "design" },
+    { "name": "content" },
+    { "name": "infrastructure" },
+    { "name": "security" },
+    { "name": "compliance" },
+    { "name": "hipaa" },
+    { "name": "feature" },
+    { "name": "bug" },
+    { "name": "chore" },
+    { "name": "research" },
+    { "name": "refactor" },
+    { "name": "documentation" },
+    { "name": "testing" },
+    { "name": "p0" },
+    { "name": "p1" },
+    { "name": "p2" }
+  ],
+  "projects": [
+    { "name": "Authentication & Roles System" },
+    { "name": "Onboarding Flow" },
+    { "name": "Training Scenarios Builder" },
+    { "name": "AI Simulation Engine" },
+    { "name": "Case Library" },
+    { "name": "Clinician Dashboard" },
+    { "name": "Admin Dashboard" },
+    { "name": "HIPAA Controls & Compliance" },
+    { "name": "API & Backend Services" },
+    { "name": "Frontend Web App" },
+    { "name": "Convex Integration" },
+    { "name": "Clerk Integration" },
+    { "name": "Analytics & Reporting" },
+    { "name": "Content Management" },
+    { "name": "Marketing Site" },
+    { "name": "Design System" },
+    { "name": "Infrastructure" },
+    { "name": "Payments & Billing" },
+    { "name": "Internal QA Workflow" },
+    { "name": "User Testing & Feedback" }
+  ],
+  "projectMilestones": [
+    {
+      "name": "Foundation",
+      "description": "Auth, onboarding, dashboard, Convex setup"
+    },
+    {
+      "name": "AI Simulation Engine",
+      "description": "Core conversational engine, guardrails, transcripts"
+    },
+    {
+      "name": "Scenario Builder",
+      "description": "Create/edit branching therapy scenarios"
+    },
+    {
+      "name": "Clinician Training Mode",
+      "description": "Student dashboard, assigned scenarios, progress tracking"
+    },
+    {
+      "name": "Admin Tools",
+      "description": "Training tracks, user assignments, reporting"
+    },
+    {
+      "name": "HIPAA Compliance",
+      "description": "Audit logs, encryption, access control, policy rules"
+    },
+    {
+      "name": "MVP Launch",
+      "description": "Core platform with minimum required features"
+    }
+  ],
+  "cycles": [
+    {
+      "name": "Cycle 01",
+      "length": 14,
+      "startDate": "2025-11-24"
+    },
+    {
+      "name": "Cycle 02",
+      "length": 14,
+      "startDate": "2025-12-08"
+    }
+  ],
+  "templates": [
+    {
+      "name": "Feature",
+      "description": "Standard feature request template",
+      "content": "## Summary\nExplain the feature and the problem it solves.\n\n## Requirements\n- [ ] Requirement 1\n- [ ] Requirement 2\n- [ ] Requirement 3\n\n## Design (Figma link)\nAdd design link.\n\n## Technical Notes\n- API endpoints\n- Data models\n- Frontend components\n- Convex actions\n\n## Acceptance Criteria\n- [ ] User can do X\n- [ ] UI matches Figma\n- [ ] Data persists correctly"
+    },
+    {
+      "name": "Bug",
+      "description": "Bug report template",
+      "content": "## Steps to Reproduce\n1.\n2.\n3.\n\n## Expected\n## Actual\n## Logs / Screenshots\n## Related Code Areas"
+    },
+    {
+      "name": "AI Task",
+      "description": "Tasks related to model, agent, or prompting work",
+      "content": "## Goal\nWhat the model should accomplish.\n\n## Inputs\n## Outputs\n## Approach\n- Prompt engineering\n- Retrieval\n- Tools\n- Context needs\n\n## Eval Criteria\n- Target accuracy\n- Behavioral constraints"
+    },
+    {
+      "name": "Scenario",
+      "description": "Therapy training scenario content template",
+      "content": "## Scenario Name\n## Learning Objective\n## Role\n## Situation Summary\n## AI Behaviors Needed\n## Evaluation Rubric\n## Script Outline"
+    }
+  ]
+}

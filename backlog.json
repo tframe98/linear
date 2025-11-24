@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "issues": [
+    {
+      "title": "Set up Clerk project & environment keys",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["auth", "backend", "p0", "feature"],
+      "state": "Backlog"
+    },
+    {
+      "title": "Implement user signup and login (email/password + OAuth)",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["auth", "frontend", "p0", "feature"],
+      "state": "Backlog"
+    },
+    {
+      "title": "Create role types: Student, Clinician, Admin, Content Creator",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["auth", "backend", "p0"],
+      "state": "Backlog"
+    },
+    {
+      "title": "Enforce RBAC middleware on backend routes",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["auth", "security", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add profile settings page",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["frontend", "feature", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement organization support (institution-level accounts)",
+      "teamKey": "ENG",
+      "project": "Authentication & Roles System",
+      "labels": ["backend", "feature", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Design onboarding questionnaire",
+      "teamKey": "DES",
+      "project": "Onboarding Flow",
+      "labels": ["design", "frontend", "p0"],
+      "state": "Backlog"
+    },
+    {
+      "title": "Implement onboarding multi-step UI",
+      "teamKey": "ENG",
+      "project": "Onboarding Flow",
+      "labels": ["frontend", "feature", "p0"],
+      "state": "Backlog"
+    },
+    {
+      "title": "Store onboarding responses in Convex",
+      "teamKey": "ENG",
+      "project": "Onboarding Flow",
+      "labels": ["backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add progress indicator with autosave",
+      "teamKey": "ENG",
+      "project": "Onboarding Flow",
+      "labels": ["frontend", "feature", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Initialize Next.js project with Tailwind and app router",
+      "teamKey": "ENG",
+      "project": "Frontend Web App",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Set up global layout, navigation, and theme",
+      "teamKey": "ENG",
+      "project": "Frontend Web App",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create dashboard shell for all user roles",
+      "teamKey": "ENG",
+      "project": "Frontend Web App",
+      "labels": ["frontend", "feature", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add protected routes using Clerk middleware",
+      "teamKey": "ENG",
+      "project": "Frontend Web App",
+      "labels": ["auth", "frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement dark mode system",
+      "teamKey": "ENG",
+      "project": "Frontend Web App",
+      "labels": ["frontend", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create reusable UI components",
+      "teamKey": "DES",
+      "project": "Frontend Web App",
+      "labels": ["design", "frontend", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Initialize Convex backend",
+      "teamKey": "ENG",
+      "project": "API & Backend Services",
+      "labels": ["backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Define Convex data models (Users, Scenarios, Attempts, Messages)",
+      "teamKey": "ENG",
+      "project": "API & Backend Services",
+      "labels": ["backend", "feature", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement CRUD operations for Scenarios",
+      "teamKey": "ENG",
+      "project": "API & Backend Services",
+      "labels": ["backend", "feature", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create API for saving conversation logs",
+      "teamKey": "ENG",
+      "project": "API & Backend Services",
+      "labels": ["backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add backend rate limiting (IP + user-based)",
+      "teamKey": "ENG",
+      "project": "API & Backend Services",
+      "labels": ["security", "backend", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Define message schema for AI simulation",
+      "teamKey": "AIML",
+      "project": "AI Simulation Engine",
+      "labels": ["ai", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Build LLM request pipeline",
+      "teamKey": "AIML",
+      "project": "AI Simulation Engine",
+      "labels": ["ai", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement AI guardrails and behavior restrictions",
+      "teamKey": "AIML",
+      "project": "AI Simulation Engine",
+      "labels": ["ai", "security", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Store AI conversation messages in Convex",
+      "teamKey": "ENG",
+      "project": "AI Simulation Engine",
+      "labels": ["backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement streaming AI response handling",
+      "teamKey": "ENG",
+      "project": "AI Simulation Engine",
+      "labels": ["backend", "ai", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add scenario-specific behavior constraints",
+      "teamKey": "AIML",
+      "project": "AI Simulation Engine",
+      "labels": ["ai", "content", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Build Case Library UI (list + filters)",
+      "teamKey": "ENG",
+      "project": "Case Library",
+      "labels": ["frontend", "content", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create Case Details view",
+      "teamKey": "ENG",
+      "project": "Case Library",
+      "labels": ["frontend", "content", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add Start Simulation CTA flow",
+      "teamKey": "ENG",
+      "project": "Case Library",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create Scenario Builder UI shell",
+      "teamKey": "ENG",
+      "project": "Training Scenarios Builder",
+      "labels": ["frontend", "design", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement scenario creation (title, summary, objectives)",
+      "teamKey": "ENG",
+      "project": "Training Scenarios Builder",
+      "labels": ["frontend", "content", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add branching dialog nodes (basic)",
+      "teamKey": "ENG",
+      "project": "Training Scenarios Builder",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add delete and duplicate node tools",
+      "teamKey": "ENG",
+      "project": "Training Scenarios Builder",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add drag-and-drop node positioning",
+      "teamKey": "ENG",
+      "project": "Training Scenarios Builder",
+      "labels": ["frontend", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Create clinician dashboard for assigned cases",
+      "teamKey": "ENG",
+      "project": "Clinician Dashboard",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add attempts history table",
+      "teamKey": "ENG",
+      "project": "Clinician Dashboard",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Build Admin: User list + role management",
+      "teamKey": "ENG",
+      "project": "Admin Dashboard",
+      "labels": ["frontend", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Admin: Assign training tracks",
+      "teamKey": "ENG",
+      "project": "Admin Dashboard",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Admin: View scenario usage & stats",
+      "teamKey": "ENG",
+      "project": "Admin Dashboard",
+      "labels": ["frontend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Encrypt logs and sensitive fields",
+      "teamKey": "ENG",
+      "project": "HIPAA Controls & Compliance",
+      "labels": ["security", "hipaa", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Restrict PHI access by role",
+      "teamKey": "ENG",
+      "project": "HIPAA Controls & Compliance",
+      "labels": ["security", "hipaa", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Implement audit trails for scenario attempts",
+      "teamKey": "ENG",
+      "project": "HIPAA Controls & Compliance",
+      "labels": ["security", "hipaa", "backend", "p0"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Set up Playwright end-to-end tests",
+      "teamKey": "QA",
+      "project": "Internal QA Workflow",
+      "labels": ["testing", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Mock LLM responses for deterministic testing",
+      "teamKey": "QA",
+      "project": "Internal QA Workflow",
+      "labels": ["testing", "ai", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Manual QA pass for Cycle 1",
+      "teamKey": "QA",
+      "project": "Internal QA Workflow",
+      "labels": ["testing", "qa", "p1"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Build marketing landing page",
+      "teamKey": "DES",
+      "project": "Marketing Site",
+      "labels": ["frontend", "design", "p2"],
+      "state": "Backlog"
+    },
+
+    {
+      "title": "Add signup CTA linking to main app",
+      "teamKey": "ENG",
+      "project": "Marketing Site",
+      "labels": ["frontend", "p2"],
+      "state": "Backlog"
+    }
+  ]
+}
